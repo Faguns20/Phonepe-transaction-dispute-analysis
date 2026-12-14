@@ -80,7 +80,7 @@ Transactions are classified using predefined rules based on detected issue signa
 ## Generated Reports
 
 - `report_file.csv` – Detailed transaction, refund, complaint and priority information for 5,000 transactions.
-- `summary_file.csv` – Summary of transactions grouped by support priority.
+- `Priority_summary_file.csv` – Summary of transactions grouped by support priority.
 - `transaction_dashboard.html` – Interactive transaction analysis dashboard.
 - `priority_dashboard.html` – Interactive support priority dashboard.
 
