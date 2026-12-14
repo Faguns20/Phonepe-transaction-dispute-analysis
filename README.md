@@ -8,9 +8,9 @@ The project also includes interactive dashboards to make the analytical results 
 
 ## Live Dashboards
 
-- [Transaction & Dispute Dashboard](https://faguns20.github.io/Phonepe-transaction-dispute-analysis/transaction_dashboard.html)
-- [Customer Support Priority Dashboard](https://faguns20.github.io/Phonepe-transaction-dispute-analysis/priority_dashboard.html)
-
+- [Transaction Dashboard](https://faguns20.github.io/Phonepe-transaction-dispute-analysis/transaction_dashboard.html)
+- [Priority Dashboard](https://faguns20.github.io/Phonepe-transaction-dispute-analysis/priority_dashboard.html)
+  
 ## Technologies Used
 
 - Python
